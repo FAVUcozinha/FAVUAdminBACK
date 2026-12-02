@@ -12989,6 +12989,7 @@ const ELEMENTOS_TEMA = [
     ['tabLinhaEscolhida', 'Item escolhido — fundo (computador)', '#FBEBD4', 'cardapio', 'fundo', 'Tabela de itens', 'Linha com quantidade', '.menu-content tr.tem-qtd td:not(.item-group-cell)', 'background', '', 'c'],
     ['tabIconeFoto', 'Item — ícone', '#E09F41', 'cardapio', 'solida', 'Tabela de itens', 'Foto / (i) (38)', '.foto-hint', 'color', '', 'c'],
     ['corTituloItens', 'Item — nome', '#1D2814', 'cardapio', 'solida', 'Tabela de itens', 'Nome dos itens (39)', 'td.col-item, td.col-item .item-nome-texto', 'color', '', 'c'],
+    ['tabDescricaoItem', 'Item — descrição', '#46493A', 'cardapio', 'solida', 'Tabela de itens', 'Texto abaixo da foto/nome', '.item-descricao-lista, .item-descricao-lista *', 'color', '', 'c'],
     ['tabTamanho', 'Item — tamanho', '#1D2814', 'cardapio', 'solida', 'Tabela de itens', 'P, M, G…', '.table-card td.col-sec', 'color', '', 'c'],
     ['corDescricoes', 'Item — peso', '#46493A', 'cardapio', 'solida', 'Tabela de itens', '(1.5 kg)', '.descricao, .peso-mobile', 'color', '', 'c'],
     ['tabPreco', 'Item — preço', '#1D2814', 'cardapio', 'solida', 'Tabela de itens', 'R$ 100,00', '.table-card td.col-unid, .table-card td.col-unid span', 'color', '', 'c'],
